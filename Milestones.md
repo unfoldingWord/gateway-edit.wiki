@@ -6,11 +6,13 @@ gatewayEdit is designed to give GLs an integrated view of their translation help
 
 The goal of phase 1 is to allow viewing the scripture and helps the way tC currently does.  The helps and the scripture will be visible simultaneously and indexed to the scripture that is shown.
 
--[x] **Scripture Navigation**
-Users should be able to navigate to whatever books of scripture that are available in their GLT. The Navigation should control what scripture passage is displayed and what helps are shown at any given time. 
+- [x] **Scripture Navigation**
 
--[x] **viewing translation helps**
-TNs, TAs, TWs, and TQs should be displayed whenever they are available for the current scripture passage. Users should be able to navigate to all of the helps for the current verse of scripture. Viewing this content will depend on the available repositories in the user's currently chosen DCS organization.
+  Users should be able to navigate to whatever books of scripture that are available in their GLT. The Navigation should control what scripture passage is displayed and what helps are shown at any given time. 
+
+- [x] **viewing translation helps**
+
+  TNs, TAs, TWs, and TQs should be displayed whenever they are available for the current scripture passage. Users should be able to navigate to all of the helps for the current verse of scripture. Viewing this content will depend on the available repositories in the user's currently chosen DCS organization.
 
 ---
 ## Phase 2
@@ -18,14 +20,17 @@ TNs, TAs, TWs, and TQs should be displayed whenever they are available for the c
 
 The goal of phase 2 is to allow users to edit the helps, including OBS.
 
--[ ] **Resource Editing** (v.1.0)
-Users will able to edit the text of both markdown (TA, TW) and TSV resources (TN, TWL, TQ). 
+- [ ] **Resource Editing** (v.1.0)
 
--[ ] **OBS** (v.1.1)
-Users will be able to navigate to, and edit OBS stories and helps. 
+  Users will able to edit the text of both markdown (TA, TW) and TSV resources (TN, TWL, TQ). 
 
--[ ] **Working modes (technical requirement)** (v.1.1)
-Users should be able to work within various modes or workspaces based on what resources they wish to work with. For instance working with OBS resources should not disrupt the user's layout for Book Package harmonization.
+- [ ] **OBS** (v.1.1)
+
+  Users will be able to navigate to, and edit OBS stories and helps. 
+
+- [ ] **Working modes (technical requirement)** (v.1.1)
+
+  Users should be able to work within various modes or workspaces based on what resources they wish to work with. For instance working with OBS resources should not disrupt the user's layout for Book Package harmonization.
 
 ---
 ## Phase 3
@@ -33,14 +38,17 @@ Users should be able to work within various modes or workspaces based on what re
 
 The goal of phase 3 to scale to a larger variety of Gateway Languages. 
 
--[ ] **On Demand BP validation**
-Users will be able to run a validation check and jump to the location of the error. 
+- [ ] **On Demand BP validation**
 
--[ ] **RTL support**
-Users will be able to view and edit text fields within the scripture helps that are in a RTL language.
+  Users will be able to run a validation check and jump to the location of the error. 
 
--[ ] **Offline support**
-Users will be able to begin working online and then switch to working offline until they are ready to upload their work. 
+- [ ] **RTL support**
+
+  Users will be able to view and edit text fields within the scripture helps that are in a RTL language.
+
+- [ ] **Offline support**
+
+  Users will be able to begin working online and then switch to working offline until they are ready to upload their work. 
 
 ---
 ## Phase 4
@@ -48,37 +56,47 @@ Users will be able to begin working online and then switch to working offline un
 
 The goal of phase 4 is to allow users to translate resources and edit scripture. This goal will increase the need for a more robust submission and review process. 
 
--[ ] **Submit work for review**
-Users will be able to submit work to be reviewed by another user.
+- [ ] **Submit work for review**
 
--[ ] **Review changes**
-Users will be able to review changes in a submitted resource and use annotations to comment on the work. 
+  Users will be able to submit work to be reviewed by another user.
 
--[ ] **Scripture context**
-Users should be able to view various amounts of scriptural context ex. 3 verses, 1 paragraph, a whole chapter. 
+- [ ] **Review changes**
+
+  Users will be able to review changes in a submitted resource and use annotations to comment on the work. 
+
+- [ ] **Scripture context**
+
+  Users should be able to view various amounts of scriptural context ex. 3 verses, 1 paragraph, a whole chapter. 
 
 -[ ] **Versification**
-Users should be able to view verse ranges and scripture in alternate versifications should be seen in parallel.
 
--[ ] **Editing Scripture**
-Users will be able to make changes to scripture resources within the scripture cards. 
+  Users should be able to view verse ranges and scripture in alternate versifications should be seen in parallel.
 
--[ ] **Translate resources**
-The tC Create features for translation of resources from English source files are to be incorporated into gatewayEdit.  This will allow the user to work on translating a resource and then switch to viewing or editing other related resources.
+- [ ] **Editing Scripture**
 
--[ ] **Live validation**
-As users edit a resource content errors will be detected and the user will be notified.
+  Users will be able to make changes to scripture resources within the scripture cards. 
 
--[ ] **Search and Replace**
-Users will be able to search any resource. 
+- [ ] **Translate resources**
+
+  The tC Create features for translation of resources from English source files are to be incorporated into gatewayEdit.  This will allow the user to work on translating a resource and then switch to viewing or editing other related resources.
+
+- [ ] **Live validation**
+
+  As users edit a resource content errors will be detected and the user will be notified.
+
+- [ ] **Search and Replace**
+
+  Users will be able to search any resource. 
 
 ## Phase 5
 *gatewayEdit 3.x*
 
 The goal of phase 4 is for users to be able to align and check their scripture texts while taking advantages of gatewayEdit's other features.
 
--[ ] **Word Alignment**
-Users will be able to align scripture texts to Original Language texts. 
+- [ ] **Word Alignment**
 
--[ ] **Scripture checking**
-Users will be able to run TW and TN checks on their scripture texts.
+   Users will be able to align scripture texts to Original Language texts. 
+
+- [ ] **Scripture checking**
+
+  Users will be able to run TW and TN checks on their scripture texts.
