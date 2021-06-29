@@ -20,21 +20,21 @@ The goal of phase 1 is to allow viewing the scripture and helps the way tC curre
 
 The goal of phase 2 is to allow users to edit the helps, including OBS.
 
-- [ ] **Resource Editing** (v.1.0)
+- [ ] **Resource Editing** (*v.1.0*)
 
   Users will able to edit the text of both markdown (TA, TW) and TSV resources (TN, TWL, TQ). 
 
-- [ ] **OBS** (v.1.1)
+- [ ] **OBS** (*v.1.1*)
 
   Users will be able to navigate to, and edit OBS stories and helps. 
 
-- [ ] **Working modes (technical requirement)** (v.1.1)
+- [ ] **Working modes (technical requirement)** (*v.1.1*)
 
   Users should be able to work within various modes or workspaces based on what resources they wish to work with. For instance working with OBS resources should not disrupt the user's layout for Book Package harmonization.
 
 ---
 ## Phase 3
-*gatewayEdit 1.2*
+*gatewayEdit 1.2+*
 
 The goal of phase 3 to scale to a larger variety of Gateway Languages. 
 
