@@ -1,4 +1,4 @@
-gatewayEdit is designed to give GLs an integrated view of their translation helps.  This tool is intended to allow teams to compare and edit their helps to each other and the associated scripture texts.  It is the tool to replace the previous stopgap measures of using the "consume app" or checking within translationCore after publishing.
+gatewayEdit is designed to give GLs an integrated view of their translation helps.  This tool is intended to allow teams edit their resources based on a comparison of their helps to each other and the associated scripture texts.  It is the tool to replace the previous stopgap measures of using the "consume app" or checking within translationCore after publishing.
 
 ---
 ## Phase 1 
