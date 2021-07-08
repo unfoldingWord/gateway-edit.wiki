@@ -68,7 +68,7 @@ The goal of phase 4 is to allow users to translate resources and edit scripture.
 
   Users should be able to view various amounts of scriptural context ex. 3 verses, 1 paragraph, a whole chapter. 
 
--[ ] **Versification**
+- [ ] **Versification**
 
   Users should be able to view verse ranges and scripture in alternate versifications should be seen in parallel.
 
@@ -87,7 +87,7 @@ The goal of phase 4 is to allow users to translate resources and edit scripture.
 - [ ] **Search and Replace**
 
   Users will be able to search any resource. 
-
+---
 ## Phase 5
 *gatewayEdit 3.x*
 
