@@ -30,7 +30,7 @@ The goal of phase 2 is to allow users to edit the helps, including OBS.
 
 - [ ] **Working modes (technical requirement)** (*v.1.1*)
 
-  Users should be able to work within various modes or workspaces based on what resources they wish to work with. For instance working with OBS resources should not disrupt the user's layout for Book Package harmonization.
+  Users should be able to work within various modes or workspace layouts based on what resources they wish to work with. For instance working with OBS resources should not disrupt the user's layout for Book Package harmonization.
 
 ---
 ## Phase 3
