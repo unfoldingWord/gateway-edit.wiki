@@ -18,25 +18,40 @@ The goal of phase 1 is to allow viewing the scripture and helps the way tC curre
 ## Phase 2
 *gatewayEdit v1.x*
 
-The goal of phase 2 is to allow users to edit the helps, including OBS.
+The goal of phase 2 is to allow users to edit the helps, scripture, and alignment.
 
 - [ ] **Resource Editing** (*v.1.0*)
 
   Users will able to edit the text of both markdown (TA, TW) and TSV resources (TN, TWL, TQ). 
 
-- [ ] **OBS** (*v.1.1*)
+- [ ] **Editing Scripture** (*v.1.1*)
+
+  Users will be able to make changes to scripture resources within the scripture cards including text with verse ranges. 
+
+- [ ] **Word Alignment** (*v.1.2*)
+
+   Users will be able to align scripture texts to Original Language texts. 
+
+
+---
+Phase 3
+*gatewayEdit 1.3+*
+
+The goal of this phase is to add OBS support
+ 
+- [ ] **OBS** (*v.1.3*)
 
   Users will be able to navigate to, and edit OBS stories and helps. 
 
-- [ ] **Working modes (technical requirement)** (*v.1.1*)
+- [ ] **Working modes (technical requirement)** (*v.1.3*)
 
   Users should be able to work within various modes or workspace layouts based on what resources they wish to work with. For instance working with OBS resources should not disrupt the user's layout for Book Package harmonization.
 
 ---
-## Phase 3
-*gatewayEdit 1.2+*
+## Phase 4
+*gatewayEdit 1.4+*
 
-The goal of phase 3 to scale to a larger variety of Gateway Languages. 
+The goal of phase 4 to scale to a larger variety of Gateway Languages. 
 
 - [ ] **On Demand BP validation**
 
@@ -54,7 +69,7 @@ The goal of phase 3 to scale to a larger variety of Gateway Languages.
 ## Phase 4
 *gatewayEdit 2.x*
 
-The goal of phase 4 is to allow users to translate resources and edit scripture. This goal will increase the need for a more robust submission and review process. 
+The goal of phase 4 is to allow users to _translate_ resources. This goal will increase the need for a more robust submission and review process. 
 
 - [ ] **Submit work for review**
 
@@ -91,11 +106,8 @@ The goal of phase 4 is to allow users to translate resources and edit scripture.
 ## Phase 5
 *gatewayEdit 3.x*
 
-The goal of phase 4 is for users to be able to align and check their scripture texts while taking advantages of gatewayEdit's other features.
+The goal of phase 4 is for users to be able to check their scripture texts while taking advantages of gatewayEdit's other features.
 
-- [ ] **Word Alignment**
-
-   Users will be able to align scripture texts to Original Language texts. 
 
 - [ ] **Scripture checking**
 
