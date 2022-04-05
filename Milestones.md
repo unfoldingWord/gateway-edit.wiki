@@ -20,7 +20,7 @@ The goal of phase 1 is to allow viewing the scripture and helps the way tC curre
 
 The goal of phase 2 is to allow users to edit the helps, scripture, and alignment.
 
-- [ ] **Resource Editing** (*v.1.0*)
+- [x] **Resource Editing** (*v.1.0*)
 
   Users will able to edit the text of both markdown (TA, TW) and TSV resources (TN, TWL, TQ). 
 
