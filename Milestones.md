@@ -28,7 +28,11 @@ The goal of phase 2 is to allow users to edit the helps, scripture, and alignmen
 
   Users will be able to make changes to scripture resources within the scripture cards including text with verse ranges. 
 
-- [ ] **Word Alignment** (*v.1.2*)
+- [ ] **Reference Ranges** (*v.1.2*)
+
+  Users should be able to add reference ranges to TSV resources and view the associated scripture. 
+
+- [ ] **Word Alignment** (*v.1.5*)
 
    Users will be able to align scripture texts to Original Language texts. 
 
@@ -83,14 +87,6 @@ The goal of phase 4 is to allow users to _translate_ resources. This goal will i
 
   Users should be able to view various amounts of scriptural context ex. 3 verses, 1 paragraph, a whole chapter. 
 
-- [ ] **Versification**
-
-  Users should be able to view verse ranges and scripture in alternate versifications should be seen in parallel.
-
-- [ ] **Editing Scripture**
-
-  Users will be able to make changes to scripture resources within the scripture cards. 
-
 - [ ] **Translate resources**
 
   The tC Create features for translation of resources from English source files are to be incorporated into gatewayEdit.  This will allow the user to work on translating a resource and then switch to viewing or editing other related resources.
@@ -102,11 +98,15 @@ The goal of phase 4 is to allow users to _translate_ resources. This goal will i
 - [ ] **Search and Replace**
 
   Users will be able to search any resource. 
+
+- [ ] **Alternate Versifications**
+
+  Users should be able to view verse spans and scripture in alternate versifications should be seen in parallel.
 ---
 ## Phase 5
 *gatewayEdit 3.x*
 
-The goal of phase 4 is for users to be able to check their scripture texts while taking advantages of gatewayEdit's other features.
+The goal of phase 4 is for users to be able to check their scripture texts while taking advantage of gatewayEdit's other features.
 
 
 - [ ] **Scripture checking**
