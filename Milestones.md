@@ -74,7 +74,7 @@ The goal of phase 4 to scale to a larger variety of Gateway Languages.
   Users will be able to begin working online and then switch to working offline until they are ready to upload their work. 
 
 ---
-## Phase 4
+## Phase 5
 *gatewayEdit 2.x*
 
 The goal of phase 4 is to allow users to _translate_ resources. This goal will increase the need for a more robust submission and review process. 
@@ -103,7 +103,7 @@ The goal of phase 4 is to allow users to _translate_ resources. This goal will i
 
   Users should be able to view verse spans and scripture in alternate versifications should be seen in parallel.
 ---
-## Phase 5
+## Phase 6
 *gatewayEdit 3.x*
 
 The goal of phase 4 is for users to be able to check their scripture texts while taking advantage of gatewayEdit's other features.
