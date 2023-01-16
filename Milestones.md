@@ -32,7 +32,7 @@ The goal of phase 2 is to allow users to edit the helps, scripture, and alignmen
 
   Users should be able to add reference ranges to TSV resources and view the associated scripture. 
 
-- [ ] **Word Alignment** (*v.1.5*)
+- [ ] **Word Alignment** (*v.1.2*)
 
    Users will be able to align scripture texts to Original Language texts. 
 
@@ -56,6 +56,10 @@ The goal of this phase is to add OBS support
 *gatewayEdit 1.4+*
 
 The goal of phase 4 to scale to a larger variety of Gateway Languages. 
+
+- [ ] **Search and Replace**
+
+  Users will be able to search any resource. 
 
 - [ ] **On Demand BP validation**
 
@@ -94,10 +98,6 @@ The goal of phase 4 is to allow users to _translate_ resources. This goal will i
 - [ ] **Live validation**
 
   As users edit a resource content errors will be detected and the user will be notified.
-
-- [ ] **Search and Replace**
-
-  Users will be able to search any resource. 
 
 - [ ] **Alternate Versifications**
 
