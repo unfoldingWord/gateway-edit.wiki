@@ -24,7 +24,7 @@ The goal of phase 2 is to allow users to edit the helps, scripture, and alignmen
 
   Users will able to edit the text of both markdown (TA, TW) and TSV resources (TN, TWL, TQ). 
 
-- [ ] **Editing Scripture** (*v.1.1*)
+- [x] **Editing Scripture** (*v.1.1*)
 
   Users will be able to make changes to scripture resources within the scripture cards including text with verse ranges. 
 
@@ -32,7 +32,7 @@ The goal of phase 2 is to allow users to edit the helps, scripture, and alignmen
 
   Users should be able to add reference ranges to TSV resources and view the associated scripture. 
 
-- [ ] **Word Alignment** (*v.1.2*)
+- [x] **Word Alignment** (*v.1.2*)
 
    Users will be able to align scripture texts to Original Language texts. 
 
