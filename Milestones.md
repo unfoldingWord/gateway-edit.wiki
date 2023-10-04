@@ -82,7 +82,7 @@ The goal of phase 4 to scale to a larger variety of Gateway Languages.
 
 The goal of phase 4 is to allow users to _translate_ resources. This goal will increase the need for a more robust submission and review process. 
 
-- [ ] **Submit work for review**
+- [x] **Submit work for review**
 
   Users will be able to submit work to be reviewed by another user.
 
